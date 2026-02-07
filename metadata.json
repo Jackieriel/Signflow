@@ -1,0 +1,7 @@
+{
+  "name": "SignFlow",
+  "description": "Real-time Sign Language Interpreter using Gemini 3 Flash and Vision capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
