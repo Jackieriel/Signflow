@@ -35,8 +35,8 @@ Communication is a fundamental human right. SignFlow was built with the philosop
 1. Open the application.
 2. Click **"Start Translating"** or **"Launch"**.
 3. In the Dashboard, click the **Settings icon** and enter your Google Gemini API Key.
-4. Click **"Initialize Link"** and grant camera permissions
+4. Click **"Initialize Link"** and grant camera permissions.
 5. Start signing!
 
 ---
-*Built for the Gemini 3 Hackathon by Jackson Jonah*
+*Built for the Gemini 3 Hackathon by Jackson Jonah.*
